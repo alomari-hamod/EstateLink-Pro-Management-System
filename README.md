@@ -28,35 +28,35 @@ An enterprise-grade desktop application designed for real estate agencies to str
 Here is a visual breakdown of the application interfaces and workflows, showcasing the interactive design and components layout:
 
 ### 1️⃣ Authentication Gate (Login Panel)
-![Login Page](screenshots/loginPage.jpg)
+![Login Page](screenshots/loginPage.png)
 *Secure Login interface partitioning access protocols and credentials verification.*
 
 ### 2️⃣ Owner Management Dashboard
-![Owner Page](screenshots/ownerPage.jpg)
+![Owner Page](screenshots/ownerPage.png)
 *Allows database modification of corporate/private property owners with a dedicated hook to **Jasper Reports** (`Save to Reports`).*
 
 ### 3️⃣ Main Customer Registry
-![Customer Page](screenshots/customerPage.jpg)
+![Customer Page](screenshots/customerPage.png)
 *The central tracking table for handling general customer contact matrices and general states.*
 
 ### 4️⃣ Buyer Requirements Matrix
-![Buyer Page](screenshots/buyerPage.jpg)
+![Buyer Page](screenshots/buyerPage.png)
 *Dedicated view managing workflows for registered buyers tracking budgets, specific criteria, and choices.*
 
 ### 5️⃣ Tenant Management & Contracts
-![Tenant Page](screenshots/tenantPage.jpg)
+![Tenant Page](screenshots/tenantPage.png)
 *Tracks passive rental workflows, checking monthly income states, active contracts, and communication data.*
 
 ### 6️⃣ Property Directory & Listings
-![Property Page](screenshots/propertyPage.jpg)
+![Property Page](screenshots/propertyPage.png)
 *Tracks listing logistics including pricing metrics, operational spatial square-footage, availability status, and owner assignments.*
 
 ### 7️⃣ Human Resources (HR) & Employee Tracker
-![Employee Page](screenshots/employeePage.jpg)
+![Employee Page](screenshots/employeePage.png)
 *Internal employee tracker monitoring active staff, dynamic compensation charts, job roles, and structural oversight.*
 
 ### 8️⃣ Seller Portfolio & Listings Registry
-![Seller Page](screenshots/sellerPage.jpg)
+![Seller Page](screenshots/sellerPage.png)
 *Dedicated board to log property sellers, ensuring proper record management for supply chain inventory.*
 
 ---
