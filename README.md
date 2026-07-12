@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏢 EstateLink Pro: Real Estate & Property Management System
 
 An enterprise-grade desktop application designed for real estate agencies to streamline property lifecycles, customer interactions, and employee workflows. Built with **Java (JavaFX)** and powered by a relational **PostgreSQL** database, this system provides full administrative control over real estate operations.
@@ -80,3 +81,6 @@ Here is a visual breakdown of the application interfaces and workflows, showcasi
 ├── reports/                # Jasper (.jrxml) report styling templates
 ├── screenshots/            # Contains all sorted interface images (.jpg)
 └── README.md
+=======
+# EstateLink-Pro-Management-System
+>>>>>>> b88b400a42851772bca0990118f6abc451480461
